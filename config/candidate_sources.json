@@ -1,0 +1,52 @@
+[
+  {
+    "source_id": "SRC-001",
+    "name": "车主手册乘用车销量榜",
+    "url": "https://www.icauto.com.cn/rank/rank_949.html",
+    "source_type": "media_aggregator",
+    "metric_family": ["sales_volume"],
+    "access_method": "static_fetch",
+    "parser_status": "candidate",
+    "priority": 1
+  },
+  {
+    "source_id": "SRC-002",
+    "name": "车主手册车型详情页",
+    "url": "https://www.icauto.com.cn/rank/car_1692.html",
+    "source_type": "media_aggregator",
+    "metric_family": ["sales_volume"],
+    "access_method": "static_fetch",
+    "parser_status": "candidate",
+    "priority": 1
+  },
+  {
+    "source_id": "SRC-003",
+    "name": "NE时代数据库预览",
+    "url": "https://ne-time.cn/web/database/preview",
+    "source_type": "industry_database",
+    "metric_family": ["sales_volume", "insurance_volume"],
+    "access_method": "browser_cdp",
+    "parser_status": "candidate",
+    "priority": 2
+  },
+  {
+    "source_id": "SRC-004",
+    "name": "MarkLines 中国新车销量页",
+    "url": "https://www.marklines.com/cn/statistics/flash_sales/automotive-sales-in-china-by-month",
+    "source_type": "industry_database",
+    "metric_family": ["sales_volume"],
+    "access_method": "static_fetch",
+    "parser_status": "candidate",
+    "priority": 3
+  },
+  {
+    "source_id": "SRC-005",
+    "name": "中国汽车流通协会零售销量排名快报",
+    "url": "https://www.cada.cn/Trends/info_91_9445.html",
+    "source_type": "association",
+    "metric_family": ["sales_volume"],
+    "access_method": "image_ocr",
+    "parser_status": "candidate",
+    "priority": 3
+  }
+]

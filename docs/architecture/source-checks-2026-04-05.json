@@ -1,0 +1,106 @@
+[
+  {
+    "source_id": "SRC-001",
+    "name": "车主手册乘用车销量榜",
+    "url": "https://www.icauto.com.cn/rank/rank_949.html",
+    "parser_status": "candidate",
+    "inspection": {
+      "status_code": 200,
+      "final_url": "https://www.icauto.com.cn/rank/rank_949.html",
+      "content_type": "text/html; charset=utf8",
+      "length": 123740,
+      "table_count": 1,
+      "tr_count": 501,
+      "title": "中国乘用车销量数据_乘用车销量排行榜2024_车主手册",
+      "flags": [
+        "销量",
+        "车型",
+        "Model Y",
+        "比亚迪"
+      ],
+      "error": null
+    }
+  },
+  {
+    "source_id": "SRC-002",
+    "name": "车主手册车型详情页",
+    "url": "https://www.icauto.com.cn/rank/car_1692.html",
+    "parser_status": "candidate",
+    "inspection": {
+      "status_code": null,
+      "final_url": null,
+      "content_type": null,
+      "length": null,
+      "table_count": null,
+      "tr_count": null,
+      "title": null,
+      "flags": [],
+      "error": "HTTPSConnectionPool(host='www.icauto.com.cn', port=443): Max retries exceeded with url: /rank/car_1692.html (Caused by ProxyError('Cannot connect to proxy.', RemoteDisconnected('Remote end closed connection without response')))"
+    }
+  },
+  {
+    "source_id": "SRC-003",
+    "name": "NE时代数据库预览",
+    "url": "https://ne-time.cn/web/database/preview",
+    "parser_status": "candidate",
+    "inspection": {
+      "status_code": 200,
+      "final_url": "https://ne-time.cn/web/database/preview",
+      "content_type": "text/html;charset=utf-8",
+      "length": 171409,
+      "table_count": 8,
+      "tr_count": 21,
+      "title": "数据总览 - NE时代",
+      "flags": [
+        "登录",
+        "注册",
+        "销量",
+        "车型",
+        "Model Y",
+        "比亚迪"
+      ],
+      "error": null
+    }
+  },
+  {
+    "source_id": "SRC-004",
+    "name": "MarkLines 中国新车销量页",
+    "url": "https://www.marklines.com/cn/statistics/flash_sales/automotive-sales-in-china-by-month",
+    "parser_status": "blocked",
+    "inspection": {
+      "status_code": 200,
+      "final_url": "https://www.marklines.com/cn/statistics/flash_sales/automotive-sales-in-china-by-month",
+      "content_type": "text/html; charset=UTF-8",
+      "length": 166757,
+      "table_count": 16,
+      "tr_count": 134,
+      "title": "中国新车销量 2026年 按品牌，车型，车种 - MarkLines全球汽车产业平台",
+      "flags": [
+        "登录",
+        "注册",
+        "销量",
+        "车型",
+        "Model Y",
+        "会员"
+      ],
+      "error": null
+    }
+  },
+  {
+    "source_id": "SRC-005",
+    "name": "中国汽车流通协会零售销量排名快报",
+    "url": "https://www.cada.cn/Trends/info_91_9445.html",
+    "parser_status": "candidate",
+    "inspection": {
+      "status_code": null,
+      "final_url": null,
+      "content_type": null,
+      "length": null,
+      "table_count": null,
+      "tr_count": null,
+      "title": null,
+      "flags": [],
+      "error": "HTTPSConnectionPool(host='www.cada.cn', port=443): Max retries exceeded with url: /Trends/info_91_9445.html (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
+    }
+  }
+]

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# OS
+.DS_Store
+
+# Generated data
+data/marts/
+data/raw/*
+data/staging/*
+data/processed/*
+data/uploads/*
+!data/raw/.gitkeep
+!data/staging/.gitkeep
+!data/processed/.gitkeep
+!data/uploads/.gitkeep
+
+# Generated reports
+reports/generated/*
+!reports/generated/.gitkeep
+
+# UI outputs / local backups
+output/
+backups/
+.playwright-cli/
+.streamlit-*.log
+.superpowers/
+
+# Local notebooks
+.ipynb_checkpoints/
